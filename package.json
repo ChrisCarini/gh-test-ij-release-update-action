@@ -58,7 +58,7 @@
     "@types/node": "^26.6.12",
     "@types/semver": "^7.8.0",
     "@typescript-eslint/eslint-plugin": "^8.77.0",
-    "@typescript-eslint/parser": "^8.74.0",
+    "@typescript-eslint/parser": "^8.78.0",
     "@vercel/ncc": "^0.45.1",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
